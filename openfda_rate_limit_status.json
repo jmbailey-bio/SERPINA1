@@ -1,0 +1,9 @@
+{
+  "checked_at_utc": "2026-12-07T13:46:13Z",
+  "endpoint": "https://api.fda.gov/drug/event.json",
+  "query": "https://api.fda.gov/drug/event.json?search=%28%28patient.drug.openfda.brand_name%3A%22PROLASTIN-C%22+OR+patient.drug.openfda.brand_name%3A%22PROLASTIN%22%29%29+AND+receivedate%3A%5B20260101+TO+20261207%5D&limit=1",
+  "http_status": 429,
+  "error_code": "OVER_RATE_LIMIT",
+  "error_message": "You have exceeded your rate limit. Try again later or contact us for assistance: https://api.fda.gov:443",
+  "retry_after_seconds": 36827
+}

@@ -1,0 +1,7 @@
+[project]
+name = "serpina1-aatd-translational-pharmacology"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy","pandas","scipy","certifi","gemmi","rdkit","dimorphite-dl==2.1.0","matplotlib","pillow","markdown","pymupdf"]
+[tool.uv]
+package = false

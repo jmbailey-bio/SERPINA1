@@ -1,0 +1,277 @@
+gse,gsm,sample_label,group,genotype,tissue_char,sex,age,pathology,note,raw_file_rows,total_counts,detected_genes,deseq2_size_factor,matrix_column,donor_line,treatment,timepoint,source,patient,is_rerun,det_fail_p01_pct,mean_beta
+GSE291638,GSM8839168,Healthy Control 1,Healthy_MM,MM,plasma,Female,54,None,GEO characteristics list tissue: plasma whereas overall_design specifies isolated blood neutrophils (PMID 41613853),62710,4.68352e+07,13963,1.1922,,,,,,,,,
+GSE291638,GSM8839169,Healthy Control 2,Healthy_MM,MM,plasma,Male,47,None,GEO characteristics list tissue: plasma whereas overall_design specifies isolated blood neutrophils (PMID 41613853),62712,3.83747e+07,13116,0.996999,,,,,,,,,
+GSE291638,GSM8839170,Healthy Control 3,Healthy_MM,MM,plasma,Male,70,None,GEO characteristics list tissue: plasma whereas overall_design specifies isolated blood neutrophils (PMID 41613853),62712,3.38216e+07,12321,0.857723,,,,,,,,,
+GSE291638,GSM8839171,Healthy Control 4,Healthy_MM,MM,plasma,Female,47,None,GEO characteristics list tissue: plasma whereas overall_design specifies isolated blood neutrophils (PMID 41613853),62712,4.97759e+07,13227,1.25503,,,,,,,,,
+GSE291638,GSM8839172,AATD Patient 1,AATD_ZZ,ZZ,plasma,Male,68,None,GEO characteristics list tissue: plasma whereas overall_design specifies isolated blood neutrophils (PMID 41613853),62711,3.27504e+07,12930,0.911777,,,,,,,,,
+GSE291638,GSM8839173,AATD Patient 2,AATD_ZZ,ZZ,plasma,Female,67,Liver Disease,GEO characteristics list tissue: plasma whereas overall_design specifies isolated blood neutrophils (PMID 41613853),62712,3.06423e+07,13603,0.779964,,,,,,,,,
+GSE291638,GSM8839174,AATD Patient 3,AATD_ZZ,ZZ,plasma,Female,74,None,GEO characteristics list tissue: plasma whereas overall_design specifies isolated blood neutrophils (PMID 41613853),62712,4.47788e+07,14537,1.25839,,,,,,,,,
+GSE291638,GSM8839175,AATD Patient 4,AATD_ZZ,ZZ,plasma,Female,32,None,GEO characteristics list tissue: plasma whereas overall_design specifies isolated blood neutrophils (PMID 41613853),62712,4.09385e+07,14459,1.12101,,,,,,,,,
+GSE277810,GSM8531028,"HepG2 cells, IL-6 control, replicate 1",WT_none,WT,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531029,"HepG2 cells, IL-6 control, replicate 2",WT_none,WT,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531030,"HepG2 cells, IL-6 control, replicate 3",WT_none,WT,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531031,"HepG2 cells, IL-6 4hr, replicate 1",WT_IL-6,WT,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531032,"HepG2 cells, IL-6 4hr, replicate 2",WT_IL-6,WT,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531033,"HepG2 cells, IL-6 4hr, replicate 3",WT_IL-6,WT,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531034,"HepG2 cells, IL-6 4hr, replicate 4",WT_IL-6,WT,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531035,"HepG2 cells, IL-6 24hr, replicate 1",WT_IL-6,WT,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531036,"HepG2 cells, IL-6 24hr, replicate 2",WT_IL-6,WT,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531037,"HepG2 cells, IL-6 24hr, replicate 3",WT_IL-6,WT,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531038,"HepG2 cells, ethanol control, replicate 1",WT_none,WT,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531039,"HepG2 cells, ethanol control, replicate 2",WT_none,WT,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531040,"HepG2 cells, ethanol control, replicate 3",WT_none,WT,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531041,"HepG2 cells, ethanol 3hr, replicate 1",WT_ethanol,WT,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531042,"HepG2 cells, ethanol 3hr, replicate 2",WT_ethanol,WT,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531043,"HepG2 cells, ethanol 3hr, replicate 3",WT_ethanol,WT,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531044,"HepG2 cells, ethanol 24hr, replicate 1",WT_ethanol,WT,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531045,"HepG2 cells, ethanol 24hr, replicate 2",WT_ethanol,WT,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531046,"HepG2 cells, ethanol 24hr, replicate 3",WT_ethanol,WT,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531047,"HepG2 cells, peroxide control, replicate 1",WT_none,WT,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531048,"HepG2 cells, peroxide control, replicate 2",WT_none,WT,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531049,"HepG2 cells, peroxide control, replicate 3",WT_none,WT,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531050,"HepG2 cells, peroxide 4hr, replicate 1",WT_peroxide,WT,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531051,"HepG2 cells, peroxide 4hr, replicate 2",WT_peroxide,WT,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531052,"HepG2 cells, peroxide 4hr, replicate 3",WT_peroxide,WT,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531053,"APA-mut HepG2 cells, IL-6 control, replicate 1",APA-CRISPR_none,APA-CRISPR,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531054,"APA-mut HepG2 cells, IL-6 control, replicate 2",APA-CRISPR_none,APA-CRISPR,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531055,"APA-mut HepG2 cells, IL-6 control, replicate 3",APA-CRISPR_none,APA-CRISPR,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531056,"APA-mut HepG2 cells, IL-6 4hr, replicate 1",APA-CRISPR_IL-6,APA-CRISPR,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531057,"APA-mut HepG2 cells, IL-6 4hr, replicate 2",APA-CRISPR_IL-6,APA-CRISPR,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531058,"APA-mut HepG2 cells, IL-6 4hr, replicate 3",APA-CRISPR_IL-6,APA-CRISPR,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531059,"APA-mut HepG2 cells, IL-6 24hr, replicate 1",APA-CRISPR_IL-6,APA-CRISPR,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531060,"APA-mut HepG2 cells, IL-6 24hr, replicate 2",APA-CRISPR_IL-6,APA-CRISPR,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531061,"APA-mut HepG2 cells, IL-6 24hr, replicate 3",APA-CRISPR_IL-6,APA-CRISPR,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531062,"APA-mut HepG2 cells, ethanol control, replicate 1",APA-CRISPR_none,APA-CRISPR,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531063,"APA-mut HepG2 cells, ethanol control, replicate 2",APA-CRISPR_none,APA-CRISPR,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531064,"APA-mut HepG2 cells, ethanol control, replicate 3",APA-CRISPR_none,APA-CRISPR,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531065,"APA-mut HepG2 cells, ethanol 3hr, replicate 1",APA-CRISPR_ethanol,APA-CRISPR,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531066,"APA-mut HepG2 cells, ethanol 3hr, replicate 2",APA-CRISPR_ethanol,APA-CRISPR,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531067,"APA-mut HepG2 cells, ethanol 3hr, replicate 3",APA-CRISPR_ethanol,APA-CRISPR,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531068,"APA-mut HepG2 cells, ethanol 24hr, replicate 1",APA-CRISPR_ethanol,APA-CRISPR,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531069,"APA-mut HepG2 cells, ethanol 24hr, replicate 2",APA-CRISPR_ethanol,APA-CRISPR,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531070,"APA-mut HepG2 cells, ethanol 24hr, replicate 3",APA-CRISPR_ethanol,APA-CRISPR,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531071,"APA-mut HepG2 cells, peroxide control, replicate 1",APA-CRISPR_none,APA-CRISPR,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531072,"APA-mut HepG2 cells, peroxide control, replicate 2",APA-CRISPR_none,APA-CRISPR,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531073,"APA-mut HepG2 cells, peroxide control, replicate 3",APA-CRISPR_none,APA-CRISPR,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531074,"APA-mut HepG2 cells, peroxide 4hr, replicate 1",APA-CRISPR_peroxide,APA-CRISPR,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531075,"APA-mut HepG2 cells, peroxide 4hr, replicate 2",APA-CRISPR_peroxide,APA-CRISPR,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE277810,GSM8531076,"APA-mut HepG2 cells, peroxide 4hr, replicate 3",APA-CRISPR_peroxide,APA-CRISPR,liver,,,,"GEO series has 49 GSMs (25 WT, 24 APA-CRISPR) vs 47 processed columns (24 WT, 23 APA-CRISPR; pooled 0h controls without GSM IDs)",,,,,,,,,,,,,
+GSE344995,GSM9989485,UKA6_CBZ1,AATD_CBZ,AATD Glu342Lys,hepatocyte-like cells,,,,"Log2-scale normalized expression matrix (-4.71 to 15.57); 2 PiZZ patient lines (UKA4, UKA6) + 1 control line",,,,,UKA6_CBZ1,UKA6,CBZ,,,,,,
+GSE344995,GSM9989486,UKA6_CBZ2,AATD_CBZ,AATD Glu342Lys,hepatocyte-like cells,,,,"Log2-scale normalized expression matrix (-4.71 to 15.57); 2 PiZZ patient lines (UKA4, UKA6) + 1 control line",,,,,UKA6_CBZ2,UKA6,CBZ,,,,,,
+GSE344995,GSM9989487,UKA6_SAHA1,AATD_SAHA,AATD Glu342Lys,hepatocyte-like cells,,,,"Log2-scale normalized expression matrix (-4.71 to 15.57); 2 PiZZ patient lines (UKA4, UKA6) + 1 control line",,,,,UKA6_SAHA1,UKA6,SAHA,,,,,,
+GSE344995,GSM9989488,UKA6_SAHA3,AATD_SAHA,AATD Glu342Lys,hepatocyte-like cells,,,,"Log2-scale normalized expression matrix (-4.71 to 15.57); 2 PiZZ patient lines (UKA4, UKA6) + 1 control line",,,,,UKA6_SAHA3,UKA6,SAHA,,,,,,
+GSE344995,GSM9989489,UKA6_DMSO1,AATD_DMSO,AATD Glu342Lys,hepatocyte-like cells,,,,"Log2-scale normalized expression matrix (-4.71 to 15.57); 2 PiZZ patient lines (UKA4, UKA6) + 1 control line",,,,,UKA6_DMSO1,UKA6,DMSO control,,,,,,
+GSE344995,GSM9989490,UKA6_DMSO2,AATD_DMSO,AATD Glu342Lys,hepatocyte-like cells,,,,"Log2-scale normalized expression matrix (-4.71 to 15.57); 2 PiZZ patient lines (UKA4, UKA6) + 1 control line",,,,,UKA6_DMSO2,UKA6,DMSO control,,,,,,
+GSE344995,GSM9989491,UKA4_CBZ2,AATD_CBZ,AATD Glu342Lys,hepatocyte-like cells,,,,"Log2-scale normalized expression matrix (-4.71 to 15.57); 2 PiZZ patient lines (UKA4, UKA6) + 1 control line",,,,,UKA4_CBZ2,UKA4,CBZ,,,,,,
+GSE344995,GSM9989492,UKA4_CBZ3,AATD_CBZ,AATD Glu342Lys,hepatocyte-like cells,,,,"Log2-scale normalized expression matrix (-4.71 to 15.57); 2 PiZZ patient lines (UKA4, UKA6) + 1 control line",,,,,UKA4_CBZ3,UKA4,CBZ,,,,,,
+GSE344995,GSM9989493,UKA4_SAHA2,AATD_SAHA,AATD Glu342Lys,hepatocyte-like cells,,,,"Log2-scale normalized expression matrix (-4.71 to 15.57); 2 PiZZ patient lines (UKA4, UKA6) + 1 control line",,,,,UKA4_SAHA2,UKA4,SAHA,,,,,,
+GSE344995,GSM9989494,UKA4_SAHA3,AATD_SAHA,AATD Glu342Lys,hepatocyte-like cells,,,,"Log2-scale normalized expression matrix (-4.71 to 15.57); 2 PiZZ patient lines (UKA4, UKA6) + 1 control line",,,,,UKA4_SAHA3,UKA4,SAHA,,,,,,
+GSE344995,GSM9989495,UKA4_DMSO1,AATD_DMSO,AATD Glu342Lys,hepatocyte-like cells,,,,"Log2-scale normalized expression matrix (-4.71 to 15.57); 2 PiZZ patient lines (UKA4, UKA6) + 1 control line",,,,,UKA4_DMSO1,UKA4,DMSO control,,,,,,
+GSE344995,GSM9989496,UKA4_DMSO2,AATD_DMSO,AATD Glu342Lys,hepatocyte-like cells,,,,"Log2-scale normalized expression matrix (-4.71 to 15.57); 2 PiZZ patient lines (UKA4, UKA6) + 1 control line",,,,,UKA4_DMSO2,UKA4,DMSO control,,,,,,
+GSE344995,GSM9989497,ctrl_DMSO1,Ctrl_DMSO,control,hepatocyte-like cells,,,,"Log2-scale normalized expression matrix (-4.71 to 15.57); 2 PiZZ patient lines (UKA4, UKA6) + 1 control line",,,,,ctrl_DMSO_1,ctrl,DMSO control,,,,,,
+GSE344995,GSM9989498,ctrl_DMSO2,Ctrl_DMSO,control,hepatocyte-like cells,,,,"Log2-scale normalized expression matrix (-4.71 to 15.57); 2 PiZZ patient lines (UKA4, UKA6) + 1 control line",,,,,ctrl_DMSO_2,ctrl,DMSO control,,,,,,
+GSE344995,GSM9989499,ctrl_DMSO3,Ctrl_DMSO,control,hepatocyte-like cells,,,,"Log2-scale normalized expression matrix (-4.71 to 15.57); 2 PiZZ patient lines (UKA4, UKA6) + 1 control line",,,,,ctrl_DMSO_3,ctrl,DMSO control,,,,,,
+GSE337858,GSM9861541,63.2013.001_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.001,False,8.99927,0.518034
+GSE337858,GSM9861542,63.2013.001_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.001,False,27.5457,0.464484
+GSE337858,GSM9861543,63.2013.001_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.001,False,0.20292,0.5462
+GSE337858,GSM9861544,63.2013.002_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.002,False,10.0387,0.504571
+GSE337858,GSM9861545,63.2013.003_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.003,False,12.7861,0.489738
+GSE337858,GSM9861546,63.2013.003_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.003,False,6.3515,0.515293
+GSE337858,GSM9861547,63.2013.003_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.003,False,0.369922,0.516904
+GSE337858,GSM9861548,63.2013.004_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.004,False,9.72502,0.513577
+GSE337858,GSM9861549,63.2013.005_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.005,False,3.96242,0.519886
+GSE337858,GSM9861550,63.2013.006_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.006,False,4.60595,0.527497
+GSE337858,GSM9861551,63.2013.006_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.006,False,7.27255,0.510995
+GSE337858,GSM9861552,63.2013.006_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.006,False,0.102442,0.572052
+GSE337858,GSM9861553,63.2013.007_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.007,False,10.643,0.520068
+GSE337858,GSM9861554,63.2013.008_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.008,False,9.0435,0.512137
+GSE337858,GSM9861555,63.2013.008_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.008,False,5.9728,0.515295
+GSE337858,GSM9861556,63.2013.008_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.008,False,0.135703,0.545072
+GSE337858,GSM9861557,63.2013.009_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.009,False,20.501,0.496531
+GSE337858,GSM9861558,63.2013.010_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.010,False,11.953,0.489902
+GSE337858,GSM9861559,63.2013.011_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.011,False,12.639,0.499669
+GSE337858,GSM9861560,63.2013.012_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.012,False,11.1356,0.513997
+GSE337858,GSM9861561,63.2013.012_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.012,False,1.09082,0.50442
+GSE337858,GSM9861562,63.2013.013_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.013,False,11.9291,0.499982
+GSE337858,GSM9861563,63.2013.014_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.014,False,6.6475,0.52198
+GSE337858,GSM9861564,63.2013.014_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.014,False,5.03939,0.51836
+GSE337858,GSM9861565,63.2013.014_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.014,False,1.33186,0.530504
+GSE337858,GSM9861566,63.2013.015_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.015,False,6.25275,0.525618
+GSE337858,GSM9861567,63.2013.015_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.015,False,7.54892,0.520086
+GSE337858,GSM9861568,63.2013.015_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.015,False,5.74424,0.481307
+GSE337858,GSM9861569,63.2013.016_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.016,False,11.1407,0.49565
+GSE337858,GSM9861570,63.2013.017_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.017,False,8.0684,0.499767
+GSE337858,GSM9861571,63.2013.019_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.019,False,5.72056,0.524668
+GSE337858,GSM9861572,63.2013.020_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.020,False,4.62339,0.50404
+GSE337858,GSM9861573,63.2013.020_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.020,False,3.26658,0.523415
+GSE337858,GSM9861574,63.2013.020_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.020,False,0.181323,0.551097
+GSE337858,GSM9861575,63.2013.022_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.022,False,7.39324,0.506848
+GSE337858,GSM9861576,63.2013.022_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.022,False,2.39681,0.548036
+GSE337858,GSM9861577,63.2013.022_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.022,False,0.555171,0.542808
+GSE337858,GSM9861578,63.2013.023_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.023,False,5.5546,0.523706
+GSE337858,GSM9861579,63.2013.023_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.023,False,2.63796,0.528784
+GSE337858,GSM9861580,63.2013.023_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.023,False,0.158802,0.559496
+GSE337858,GSM9861581,63.2013.024_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.024,False,5.01952,0.513911
+GSE337858,GSM9861582,63.2013.025_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.025,False,3.83769,0.521083
+GSE337858,GSM9861583,63.2013.026_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.026,False,18.3741,0.50244
+GSE337858,GSM9861584,63.2013.027_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.027,False,4.77734,0.523198
+GSE337858,GSM9861585,63.2013.028_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.028,False,8.99581,0.493951
+GSE337858,GSM9861586,63.2013.029_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.029,False,7.06709,0.530727
+GSE337858,GSM9861587,63.2013.029_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.029,False,2.6159,0.535466
+GSE337858,GSM9861588,63.2013.029_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.029,False,1.6632,0.54462
+GSE337858,GSM9861589,63.2013.030_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.030,False,6.46133,0.520758
+GSE337858,GSM9861590,63.2013.030_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.030,False,11.1639,0.504094
+GSE337858,GSM9861591,63.2013.030_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.030,False,0.419468,0.552321
+GSE337858,GSM9861592,63.2013.031_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.031,False,24.9839,0.466051
+GSE337858,GSM9861593,63.2013.032_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.032,False,11.2186,0.501479
+GSE337858,GSM9861594,63.2013.033_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.033,False,6.16821,0.533194
+GSE337858,GSM9861595,63.2013.033_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.033,False,0.792739,0.544386
+GSE337858,GSM9861596,63.2013.033_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.033,False,0.206269,0.551495
+GSE337858,GSM9861597,63.2013.034_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.034,False,0.849561,0.54783
+GSE337858,GSM9861598,63.2013.034_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.034,False,5.39256,0.527777
+GSE337858,GSM9861599,63.2013.034_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.034,False,0.267249,0.57324
+GSE337858,GSM9861600,63.2013.035_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.035,False,7.06997,0.514256
+GSE337858,GSM9861601,63.2013.036_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.036,False,2.73486,0.52923
+GSE337858,GSM9861602,63.2013.036_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.036,False,0.189985,0.551871
+GSE337858,GSM9861603,63.2013.037_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.037,False,6.80457,0.527268
+GSE337858,GSM9861604,63.2013.038_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.038,False,9.78843,0.50084
+GSE337858,GSM9861605,63.2013.039_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.039,False,2.8485,0.545042
+GSE337858,GSM9861606,63.2013.039_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.039,False,0.696072,0.557084
+GSE337858,GSM9861607,63.2013.039_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.039,False,1.19708,0.540912
+GSE337858,GSM9861608,63.2013.041_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.041,False,6.28647,0.515989
+GSE337858,GSM9861609,63.2013.042_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.042,False,6.62925,0.523581
+GSE337858,GSM9861610,63.2013.042_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.042,False,6.37656,0.519053
+GSE337858,GSM9861611,63.2013.042_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.042,False,0.386322,0.548804
+GSE337858,GSM9861612,63.2013.043_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.043,False,3.56328,0.530263
+GSE337858,GSM9861613,63.2013.044_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.044,False,15.9087,0.495689
+GSE337858,GSM9861614,63.2013.045_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.045,False,2.92195,0.523389
+GSE337858,GSM9861615,63.2013.045_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.045,False,3.34523,0.527763
+GSE337858,GSM9861616,63.2013.045_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.045,False,0.17705,0.554055
+GSE337858,GSM9861617,63.2013.046_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.046,False,5.7566,0.516772
+GSE337858,GSM9861618,63.2013.047_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.047,False,4.6026,0.520981
+GSE337858,GSM9861619,63.2013.047_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.047,False,2.83684,0.521538
+GSE337858,GSM9861620,63.2013.047_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.047,False,0.378584,0.54193
+GSE337858,GSM9861621,63.2013.048_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.048,False,9.58655,0.514692
+GSE337858,GSM9861622,63.2013.049_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.049,False,9.33535,0.519275
+GSE337858,GSM9861623,63.2013.050_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.050,False,2.50699,0.541146
+GSE337858,GSM9861624,63.2013.050_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.050,False,6.24316,0.517014
+GSE337858,GSM9861625,63.2013.050_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.050,False,2.43804,0.534311
+GSE337858,GSM9861626,63.2013.051_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.051,False,12.8948,0.513401
+GSE337858,GSM9861627,63.2013.052_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.052,False,9.36977,0.505365
+GSE337858,GSM9861628,63.2013.054_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.054,False,0.490958,0.559254
+GSE337858,GSM9861629,63.2013.054_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.054,False,3.96566,0.520114
+GSE337858,GSM9861630,63.2013.054_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.054,False,2.75345,0.50528
+GSE337858,GSM9861631,63.2013.055_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.055,False,1.23184,0.534507
+GSE337858,GSM9861632,63.2013.055_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.055,False,5.17544,0.528057
+GSE337858,GSM9861633,63.2013.055_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.055,False,0.336313,0.546969
+GSE337858,GSM9861634,63.2013.056_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.056,False,6.4842,0.489288
+GSE337858,GSM9861635,63.2013.056_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.056,False,5.79552,0.524014
+GSE337858,GSM9861636,63.2013.056_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.056,False,0.212621,0.56353
+GSE337858,GSM9861637,63.2013.057_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.057,False,4.04858,0.528801
+GSE337858,GSM9861638,63.2013.057_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.057,False,1.92121,0.536523
+GSE337858,GSM9861639,63.2013.057_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.057,False,0.0786502,0.567286
+GSE337858,GSM9861640,63.2013.058_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.058,False,6.52762,0.513115
+GSE337858,GSM9861641,63.2013.058_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.058,False,6.29583,0.509845
+GSE337858,GSM9861642,63.2013.058_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.058,False,0.193911,0.543257
+GSE337858,GSM9861643,63.2013.059_y1_cfDNA_rerun,cfDNA_Baseline,AATD,cfDNA,,,,Technical rerun duplicate,,,,,,,,Baseline,plasma,63.2013.059,True,14.5459,0.506478
+GSE337858,GSM9861644,63.2013.059_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.059,False,4.44483,0.519562
+GSE337858,GSM9861645,63.2013.059_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.059,False,0.301781,0.544446
+GSE337858,GSM9861646,63.2013.060_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.060,False,4.72075,0.509847
+GSE337858,GSM9861647,63.2013.061_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.061,False,5.66258,0.502232
+GSE337858,GSM9861648,63.2013.061_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.061,False,2.92888,0.537207
+GSE337858,GSM9861649,63.2013.061_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.061,False,0.312522,0.549602
+GSE337858,GSM9861650,63.2013.062_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.062,False,3.63327,0.551485
+GSE337858,GSM9861651,63.2013.062_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.062,False,5.95039,0.524078
+GSE337858,GSM9861652,63.2013.062_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.062,False,0.366226,0.542343
+GSE337858,GSM9861653,63.2013.063_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.063,False,10.9212,0.486382
+GSE337858,GSM9861654,63.2013.064_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.064,False,4.004,0.532051
+GSE337858,GSM9861655,63.2013.067_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.067,False,2.57617,0.532382
+GSE337858,GSM9861656,63.2013.068_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.068,False,3.06493,0.525922
+GSE337858,GSM9861657,63.2013.069_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.069,False,2.83857,0.528179
+GSE337858,GSM9861658,63.2013.069_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.069,False,3.80316,0.525037
+GSE337858,GSM9861659,63.2013.069_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.069,False,0.128774,0.559296
+GSE337858,GSM9861660,63.2013.071_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.071,False,0.210427,0.555257
+GSE337858,GSM9861661,63.2013.071_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.071,False,5.00728,0.526451
+GSE337858,GSM9861662,63.2013.071_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.071,False,0.102326,0.545782
+GSE337858,GSM9861663,63.2013.072_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.072,False,0.707852,0.5486
+GSE337858,GSM9861664,63.2013.073_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.073,False,0.17832,0.573321
+GSE337858,GSM9861665,63.2013.073_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.073,False,5.16516,0.536641
+GSE337858,GSM9861666,63.2013.073_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.073,False,47.5872,0.393158
+GSE337858,GSM9861667,63.2013.074_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.074,False,0.796204,0.538316
+GSE337858,GSM9861668,63.2013.075_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.075,False,3.94314,0.529067
+GSE337858,GSM9861669,63.2013.076_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.076,False,2.16663,0.524866
+GSE337858,GSM9861670,63.2013.076_y3_cfDNA_rerun,cfDNA_Followup,AATD,cfDNA,,,,Technical rerun duplicate,,,,,,,,Followup,plasma,63.2013.076,True,91.4358,0.460495
+GSE337858,GSM9861671,63.2013.076_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.076,False,0.458735,0.512912
+GSE337858,GSM9861672,63.2013.078_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.078,False,6.97319,0.52871
+GSE337858,GSM9861673,63.2013.078_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.078,False,4.61819,0.540094
+GSE337858,GSM9861674,63.2013.078_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.078,False,0.230176,0.550881
+GSE337858,GSM9861675,63.2013.080_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.080,False,6.02223,0.51275
+GSE337858,GSM9861676,63.2013.083_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.083,False,5.44292,0.529683
+GSE337858,GSM9861677,63.2013.084_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.084,False,5.09113,0.525804
+GSE337858,GSM9861678,63.2013.085_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.085,False,3.37826,0.545095
+GSE337858,GSM9861679,63.2013.089_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.089,False,0.662348,0.539896
+GSE337858,GSM9861680,63.2013.089_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.089,False,8.52448,0.500493
+GSE337858,GSM9861681,63.2013.089_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.089,False,0.10914,0.559706
+GSE337858,GSM9861682,63.2013.090_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.090,False,6.52335,0.517131
+GSE337858,GSM9861683,63.2013.092_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.092,False,8.09624,0.508915
+GSE337858,GSM9861684,63.2013.092_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.092,False,4.55929,0.525204
+GSE337858,GSM9861685,63.2013.092_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.092,False,0.405378,0.544235
+GSE337858,GSM9861686,63.2013.093_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.093,False,1.43926,0.547294
+GSE337858,GSM9861687,63.2013.093_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.093,False,5.32592,0.519172
+GSE337858,GSM9861688,63.2013.093_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.093,False,0.644793,0.511216
+GSE337858,GSM9861689,63.2013.094_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.094,False,3.97859,0.511165
+GSE337858,GSM9861690,63.2013.094_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.094,False,2.26919,0.538739
+GSE337858,GSM9861691,63.2013.094_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.094,False,0.185943,0.568957
+GSE337858,GSM9861692,63.2013.095_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.095,False,5.03396,0.539869
+GSE337858,GSM9861693,63.2013.096_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.096,False,4.28222,0.520078
+GSE337858,GSM9861694,63.2013.097_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.097,False,2.69928,0.543879
+GSE337858,GSM9861695,63.2013.098_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.098,False,6.76484,0.522545
+GSE337858,GSM9861696,63.2013.098_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.098,False,3.32063,0.531081
+GSE337858,GSM9861697,63.2013.098_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.098,False,0.959048,0.518022
+GSE337858,GSM9861698,63.2013.099_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.099,False,3.63396,0.516469
+GSE337858,GSM9861699,63.2013.099_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.099,False,1.74463,0.543693
+GSE337858,GSM9861700,63.2013.099_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.099,False,0.218627,0.55034
+GSE337858,GSM9861701,63.2013.100_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.100,False,6.85169,0.517192
+GSE337858,GSM9861702,63.2013.100_y3_tissue,tissue_Followup,AATD,tissue,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,liver,63.2013.100,False,0.160072,0.537839
+GSE337858,GSM9861703,63.2013.103_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.103,False,4.52891,0.513093
+GSE337858,GSM9861704,63.2013.104_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.104,False,11.9489,0.5073
+GSE337858,GSM9861705,63.2013.105_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.105,False,5.41243,0.501044
+GSE337858,GSM9861706,63.2013.060_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.060,False,1.64657,0.512913
+GSE337858,GSM9861707,63.2013.074_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.074,False,2.44971,0.508789
+GSE337858,GSM9861708,63.2013.017_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.017,False,2.76777,0.512774
+GSE337858,GSM9861709,63.2013.100_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.100,False,3.51997,0.50419
+GSE337858,GSM9861710,63.2013.067_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.067,False,3.48463,0.513052
+GSE337858,GSM9861711,63.2013.096_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.096,False,2.70899,0.514419
+GSE337858,GSM9861712,63.2013.016_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.016,False,2.32232,0.515009
+GSE337858,GSM9861713,63.2013.049_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.049,False,1.70293,0.511797
+GSE337858,GSM9861714,63.2013.035_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.035,False,1.91694,0.511371
+GSE337858,GSM9861715,63.2013.072_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.072,False,2.21849,0.512211
+GSE337858,GSM9861716,63.2013.083_y2_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.083,False,4.59983,0.507124
+GSE337858,GSM9861717,63.2013.019_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.019,False,2.57975,0.507691
+GSE337858,GSM9861718,63.2013.052_y2_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.052,False,2.73463,0.512847
+GSE337858,GSM9861719,63.2013.063_y2_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.063,False,3.71053,0.500794
+GSE337858,GSM9861720,63.2013.076_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.076,False,1.72742,0.521759
+GSE337858,GSM9861721,63.2013.103_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.103,False,6.51746,0.488251
+GSE337858,GSM9861722,63.2013.043_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.043,False,10.952,0.470206
+GSE337858,GSM9861723,63.2013.051_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.051,False,0.282263,0.537276
+GSE337858,GSM9861724,63.2013.095_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.095,False,4.08773,0.502029
+GSE337858,GSM9861725,63.2013.027_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.027,False,2.71765,0.516789
+GSE337858,GSM9861726,63.2013.090_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.090,False,3.81737,0.502985
+GSE337858,GSM9861727,63.2013.013_y2_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.013,False,0.323956,0.532885
+GSE337858,GSM9861728,63.2013.046_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.046,False,1.69242,0.517923
+GSE337858,GSM9861729,63.2013.010_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.010,False,1.05502,0.527283
+GSE337858,GSM9861730,63.2013.025_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.025,False,0.863651,0.542805
+GSE337858,GSM9861731,63.2013.038_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.038,False,1.21024,0.549611
+GSE337858,GSM9861732,63.2013.007_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.007,False,1.31627,0.536699
+GSE337858,GSM9861733,63.2013.002_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.002,False,1.14522,0.534791
+GSE337858,GSM9861734,63.2013.080_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.080,False,0.888597,0.538514
+GSE337858,GSM9861735,63.2013.004_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.004,False,2.26873,0.524648
+GSE337858,GSM9861736,63.2013.005_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.005,False,1.99201,0.521284
+GSE337858,GSM9861737,63.2013.028_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.028,False,1.12478,0.536185
+GSE337858,GSM9861738,63.2013.048_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.048,False,2.40836,0.513757
+GSE337858,GSM9861739,63.2013.104_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.104,False,3.30689,0.511519
+GSE337858,GSM9861740,63.2013.064_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.064,False,2.33826,0.524925
+GSE337858,GSM9861741,63.2013.059_y1_cfDNA,cfDNA_Baseline,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Baseline,plasma,63.2013.059,False,5.325,0.50139
+GSE337858,GSM9861742,63.2013.068_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.068,False,5.21471,0.500148
+GSE337858,GSM9861743,63.2013.097_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.097,False,1.02361,0.537962
+GSE337858,GSM9861744,63.2013.032_y3_cfDNA,cfDNA_Followup,AATD,cfDNA,,,,Unique patient-tissue-timepoint EPIC profile,,,,,,,,Followup,plasma,63.2013.032,False,0.601484,0.551621

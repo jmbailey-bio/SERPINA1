@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "certificate_id": "cert-29425d30781f",
+  "issued_at_utc": "2026-12-07T15:23:21Z",
+  "topic_id": "SERPINA1",
+  "project": "frontier-raredisease-genomics",
+  "workspace": "2026-12-07-raredisease-serpina1",
+  "pdf_filename": "SERPINA1_Translational_Pharmacology_Preprint.pdf",
+  "pdf_sha256": "a2f9b65511b00e6bb5bfd634b2e6c67edfe5d5dba67637e454296b26481d6edf",
+  "pdf_bytes": 2789699,
+  "preproof_lint_passed": true,
+  "rigor_score": 100,
+  "rigor_grade": "A+",
+  "proof_board": {
+    "proof1_forensics": "claudeAgent/claude-sonnet-5-5:xhigh",
+    "proof2_visual_pdf": "antigravity/gemini-4-neon:xhigh",
+    "proof3_reviewer2_pi": "claudeAgent/claude-sonnet-5-5:xhigh",
+    "final_signoff": "claudeAgent/claude-sonnet-5-5:xhigh",
+    "independent_families": [
+      "antigravity",
+      "claudeagent"
+    ]
+  },
+  "certified": true,
+  "lint_excerpt": "{\n  \"passed\": true,\n  \"workspace\": \"2026-12-07-raredisease-serpina1\",\n  \"critical_count\": 0,\n  \"warning_count\": 0,\n  \"checks_passed\": [\n    \"py_compile (8 scripts)\",\n    \"no_hardcoded_local_paths\",\n    \"no_leaked_secrets\",\n    \"gitignore_hy"
+}

@@ -1,0 +1,14 @@
+contrast_id,gse,contrast_label,group_a,n_a,group_b,n_b,expression_scale,m_full,m_panel,zero_var_excluded,n_sig_full_q05,n_sig_panel_q05,sensitivity_method,sensitivity_spearman_rho
+1,GSE344995,AATD_DMSO vs Ctrl_DMSO,AATD_DMSO,4,Ctrl_DMSO,3,deposited log2 normalized,20129,19,0,2437,4,,
+2,GSE344995,AATD_SAHA vs AATD_DMSO,AATD_SAHA,4,AATD_DMSO,4,deposited log2 normalized,20129,19,0,8541,7,UKA6 vs UKA4 patient-line SAHA concordance,0.763571
+3,GSE344995,AATD_CBZ vs AATD_DMSO,AATD_CBZ,4,AATD_DMSO,4,deposited log2 normalized,20129,19,0,0,1,,
+4,GSE344995,AATD_SAHA vs AATD_CBZ,AATD_SAHA,4,AATD_CBZ,4,deposited log2 normalized,20129,19,0,7706,5,,
+5,GSE344995,UKA6_SAHA vs UKA6_DMSO (donor sensitivity),UKA6_SAHA,2,UKA6_DMSO,2,deposited log2 normalized,20129,19,0,0,3,,
+6,GSE344995,UKA4_SAHA vs UKA4_DMSO (donor sensitivity),UKA4_SAHA,2,UKA4_DMSO,2,deposited log2 normalized,20129,19,0,0,2,,
+7,GSE277810,WT_IL6_24h vs WT_0h,WT::HepG2_24h_IL6,3,WT::HepG2_0h,8,log2(normalized_CPM + 1),12531,16,0,1223,7,log2(normalized_CPM + 0.1) pseudocount sensitivity,0.996035
+8,GSE277810,WT_IL6_4h vs WT_0h,WT::HepG2_4h_IL6,4,WT::HepG2_0h,8,log2(normalized_CPM + 1),12531,16,0,160,4,log2(normalized_CPM + 0.1) pseudocount sensitivity,0.994923
+9,GSE277810,WT_Peroxide_4h vs WT_0h,WT::HepG2_4h_Peroxide,3,WT::HepG2_0h,8,log2(normalized_CPM + 1),12531,16,0,1702,3,log2(normalized_CPM + 0.1) pseudocount sensitivity,0.996176
+10,GSE277810,WT_EtOH_24h vs WT_0h,WT::HepG2_24h_EtOH,3,WT::HepG2_0h,8,log2(normalized_CPM + 1),12531,16,0,3,1,log2(normalized_CPM + 0.1) pseudocount sensitivity,0.994349
+11,GSE277810,APAmut_0h vs WT_0h,APAmut::HepG2_0h,9,WT::HepG2_0h,8,log2(normalized_CPM + 1),12531,16,0,101,1,log2(normalized_CPM + 0.1) pseudocount sensitivity,0.993073
+12,GSE277810,APAmut_IL6_24h vs APAmut_0h,APAmut::HepG2_24h_IL6,3,APAmut::HepG2_0h,9,log2(normalized_CPM + 1),12531,16,0,1430,7,log2(normalized_CPM + 0.1) pseudocount sensitivity,0.99543
+13,GSE291638,AATD_ZZ vs Healthy_MM,AATD_ZZ,4,Healthy_MM,4,log2(DESeq2_SF_norm + 1); n_pos=9189; GM_SF=1.0317,20565,20,42145,0,1,unnormalized log2(raw_count + 1) sensitivity,0.998124
