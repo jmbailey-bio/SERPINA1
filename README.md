@@ -1,5 +1,7 @@
 # Alpha-1 antitrypsin deficiency (`SERPINA1`) translational pharmacology
 
+Passed internal AI review (2026-12-07).
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24942720.svg)](https://doi.org/10.5281/zenodo.24942720)
 [![Verified Reproducible](https://github.com/jmbailey-bio/SERPINA1/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/SERPINA1/actions/workflows/verify.yml)
 
